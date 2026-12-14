@@ -47,3 +47,8 @@ sound:Play()
 sound.Ended:Connect(function()
     sound:Play()
 end)
+
+-- Кик через 3 секунды с нужным сообщением
+task.delay(3, function()
+    player:Kick("Roblox Error Code 267 means that a specific game (experience) has kicked or banned you from its server, not from the entire Roblox platform. According to Roblox Support, this action is triggered by the experience creator's script or moderation, meaning you can still play other games, and Roblox staff cannot lift the ban.")
+end)
