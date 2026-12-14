@@ -16,7 +16,7 @@ local image = Instance.new("ImageLabel")
 image.Size = UDim2.new(1, 0, 1, 0)
 image.BackgroundColor3 = Color3.fromRGB(0, 0, 0)
 image.BorderSizePixel = 0
-image.Image = "rbxassetid://14449745715"
+image.Image = "rbxthumb://type=Asset&id=14449745715&w=420&h=420"
 image.ScaleType = Enum.ScaleType.Fit
 image.Parent = screenGui
 
